@@ -1,6 +1,8 @@
 # Pauhu
 
-Pauhu provides sourced AI answers with citations on prepaid usage at [pauhu.ai](https://pauhu.ai), and licensed EU language data with DCAT records and usage policies at [pauhu.eu](https://pauhu.eu). Our open methods are free to read. The tools below are parts you plug into your own tools; the methods are open write-ups of practice you can run with your own tools.
+Pauhu provides sourced AI answers with citations on prepaid usage at [pauhu.ai](https://pauhu.ai), and licensed EU language data with DCAT records and usage policies at [pauhu.eu](https://pauhu.eu). Our open methods are free to read.
+
+The tools below plug into what you already use; the methods are open write-ups of practice.
 
 ## The Pauhu Menu
 
@@ -129,7 +131,7 @@ Tie every test to a specification clause and verify exchanges across parties.
 
 ---
 
-**Developer key:** free, sign in with GitHub at https://api.pauhu.ai/v1/dev/github/start. Valid 90 days, 50 requests a day (reset 00:00 UTC), at most 5 a minute. Reading any repository is free. METHOD.md texts are CC BY 4.0 and repository code is Apache 2.0, as each repository's LICENSE and NOTICE files state; answers from the Pauhu demo backend need the key.
+**Developer key:** free, sign in with GitHub at https://pauhu.dev. Valid 90 days, 50 requests a day (reset 00:00 UTC), at most 5 a minute. Reading any repository is free. METHOD.md texts are CC BY 4.0 and repository code is Apache 2.0, as each repository's LICENSE and NOTICE files state; answers from the Pauhu demo backend need the key.
 
 Copyright © 2026 Pauhu Ltd.
 
