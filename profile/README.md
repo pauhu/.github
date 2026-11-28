@@ -1,6 +1,6 @@
 # Pauhu
 
-Pauhu is a modular AI system. The tools below are parts you plug into your own tools; the methods are open write-ups of practice you can run with your own tools.
+Pauhu provides sourced AI answers with citations on prepaid usage at [pauhu.ai](https://pauhu.ai), and licensed EU language data with DCAT records and usage policies at [pauhu.eu](https://pauhu.eu). Our open methods are free to read. The tools below are parts you plug into your own tools; the methods are open write-ups of practice you can run with your own tools.
 
 ## The Pauhu Menu
 
@@ -11,6 +11,8 @@ Every Pauhu repository, in one place. Each one has the same quickstart and works
 ## TOOLS
 
 *Parts you plug into your own tools*
+
+What we sell: sourced answers with citations, on prepaid usage at [pauhu.ai](https://pauhu.ai).
 
 **[Pauhu Client](https://github.com/pauhu/ai-assistant)**  
 Ask Pauhu sourced questions from your terminal.
@@ -54,6 +56,8 @@ Web answers that cite the page they came from, with its version date where the p
 
 *Open methods for building with AI agents*
 
+The methods are free. What we sell: sourced answers with citations, on prepaid usage at [pauhu.ai](https://pauhu.ai).
+
 **[Pauhu Coding Agent](https://github.com/pauhu/coding-agent)**  
 Develop software for regulated environments with a coding agent, with traceable evidence.
 
@@ -79,6 +83,8 @@ Write checkable forecasts, score them against outcomes and baselines.
 
 *Open methods for models, data and devices*
 
+The methods are free. What we sell: sourced answers with citations, on prepaid usage at [pauhu.ai](https://pauhu.ai).
+
 **[Pauhu Quantization](https://github.com/pauhu/quantization)**  
 Shrink a model and measure what it loses on a held-out set.
 
@@ -97,6 +103,29 @@ Vehicle and machine data logs on your device, OBD2 included; the method excludes
 **[Pauhu Medical Devices](https://github.com/pauhu/medical-devices)**  
 Read-only analysis of device logs kept local, with privacy and safety review checks; no diagnosis or alarm handling.
 
+
+---
+
+## INTEROPERABILITY
+
+*Open methods for exchanging data between organisations and systems*
+
+The methods are free. What we sell: licensed EU language data with DCAT records and usage policies, at [pauhu.eu](https://pauhu.eu).
+
+**[Pauhu Data Sharing](https://github.com/pauhu/data-sharing)**  
+Record the legal basis, agreement and machine-readable usage policy for each data flow.
+
+**[Pauhu Metadata](https://github.com/pauhu/metadata)**  
+Describe datasets in DCAT with controlled vocabularies, SHACL validation and origin version.
+
+**[Pauhu Data Mapping](https://github.com/pauhu/data-mapping)**  
+Map schemas and en, fi and sv terms with reviewed crosswalks and round-trip tests.
+
+**[Pauhu API Design](https://github.com/pauhu/api-design)**  
+Write OpenAPI contracts, version them and catch breaking changes before release.
+
+**[Pauhu Conformance Testing](https://github.com/pauhu/conformance-testing)**  
+Tie every test to a specification clause and verify exchanges across parties.
 
 ---
 
