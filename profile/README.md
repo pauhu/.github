@@ -59,10 +59,10 @@ Measure how source material changes model answers.
 **[Forecasting](https://github.com/pauhu/forecasting)**  
 Write forecasts with resolution criteria and score them against outcomes and baselines.
 
-**[Regulated Software](https://github.com/pauhu/coding-agent)**  
+**[Regulated Software](https://github.com/pauhu/regulated-software)**  
 Develop software for regulated industries with an AI coding assistant, keeping evidence an auditor can trace.
 
-**[Shared Task Board](https://github.com/pauhu/multi-agent)**  
+**[Shared Task Board](https://github.com/pauhu/shared-task-board)**  
 Several AI workers on one task board, with claims, leases, cross-review and receipts.
 
 **[Spec-Driven Development](https://github.com/pauhu/spec-driven-development)**  
