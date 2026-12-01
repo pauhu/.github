@@ -1,6 +1,6 @@
 # Pauhu
 
-Developers and partners building with Pauhu: a real knowledge engine with named sources for code, standards, law, terminology and translation, through the MCP server, client and ultralight edge modules for mobile, computer and server. Get a dev key: https://api.pauhu.dev/v1/dev/github/start
+For developers and partners building quantum-safe AI with Pauhu: a real knowledge engine with named sources for code, standards, law, terminology and translation, through the MCP server, client and ultralight edge modules for mobile, computer and server. Get a dev key: https://api.pauhu.dev/v1/dev/github/start
 
 ---
 
