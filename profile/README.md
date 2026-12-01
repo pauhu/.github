@@ -1,8 +1,6 @@
 # Pauhu
 
-Pauhu answers questions from the source and cites it. Answers are available on prepaid usage at [pauhu.ai](https://pauhu.ai). Licensed EU language data, with DCAT records and usage policies, is sold at [pauhu.eu](https://pauhu.eu). Documentation: [pauhu.dev](https://pauhu.dev).
-
-Reading any repository is free. Answers from the Pauhu backend need a free developer key.
+Developers and partners building with Pauhu: a real knowledge engine with named sources for code, standards, law, terminology and translation, through the MCP server, client and ultralight edge modules for mobile, computer and server. Get a dev key: https://api.pauhu.dev/v1/dev/github/start
 
 ---
 
