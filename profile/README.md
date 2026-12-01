@@ -36,7 +36,7 @@ Connect any MCP-capable assistant to Pauhu sources for code, standards, law, ter
 Keep source, version date and validation results with each measurement record.
 
 **[Post-Quantum Cryptography](https://github.com/pauhu/post-quantum-cryptography)**  
-Proposed: post-quantum key encapsulation and signatures, built on an open library.
+Quantum-safe key encapsulation and signatures, built on an open library.
 
 **[Tool Calling](https://github.com/pauhu/tool-calling)**  
 Let a local model call tools that run on your device.
