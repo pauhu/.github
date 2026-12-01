@@ -9,106 +9,106 @@ For developers and partners building quantum-safe AI with Pauhu: a real knowledg
 *Clients that call the Pauhu backend.*
 
 **[Bench](https://github.com/pauhu/llm-benchmark)**  
-Client for small language model benchmarks in English, Finnish and Swedish, scored by the Pauhu backend.
+Checks whether a small language model answers from the source or from memory, scored on EU law, standards and terminology in English, Finnish and Swedish.
 
 **[Client](https://github.com/pauhu/ai-assistant)**  
-Ask Pauhu from your terminal and get a cited answer with a receipt.
+A command-line assistant that answers from the Pauhu knowledge engine instead of model memory: code, standards, law, terminology and translation, cited, with a receipt.
 
 **[Database Client](https://github.com/pauhu/database-client)**  
-Read-only questions over the tables of a local SQL database that you grant.
+Ask questions of your local SQL database read-only, through the tables you grant.
 
 **[Device Firewall](https://github.com/pauhu/llm-security)**  
-Control which AI calls may leave a device that uses Pauhu.
+Decide which AI calls may leave the machine, and keep prompts and data local by default.
 
 **[Edge AI](https://github.com/pauhu/edge-ai)**  
-Reading, hearing, speaking and seeing on your own device, where your device and the model pack support it.
+Ultralight modules that read, hear, speak and see on your own device, backed by the Pauhu knowledge engine.
 
 **[Folder Assistant](https://github.com/pauhu/local-ai)**  
-Run Pauhu over the folders you grant, and nothing else.
+Local AI over the folders you grant, and nothing else.
 
 **[Linux Client](https://github.com/pauhu/pauhu-linux)**  
-Pauhu command line for Linux.
+Drive real terminal sessions and builds without a model turn per command.
 
 **[MCP Server](https://github.com/pauhu/mcp-server)**  
-Connect any MCP-capable assistant to Pauhu sources for code, standards, law, terminology and translation.
+Connects any AI assistant to named sources for code, standards, law, terminology, translation, cross-reference and a live terminal. Connecting is the whole install.
 
 **[Measurement Provenance](https://github.com/pauhu/data-provenance)**  
-Keep source, version date and validation results with each measurement record.
+Lineage and audit trail for sensor and measurement data, from the instrument to the AI model, with source, version date and validation results attached.
 
 **[Post-Quantum Cryptography](https://github.com/pauhu/post-quantum-cryptography)**  
-Quantum-safe key encapsulation and signatures, built on an open library.
+Proposed: quantum-safe key encapsulation and signatures for AI tools and devices, built on an open library.
 
 **[Tool Calling](https://github.com/pauhu/tool-calling)**  
-Let a local model call tools that run on your device.
+Function calling for local and small language models: plans which tool to call, runs it on your device, works with MCP.
 
 **[Web Search](https://github.com/pauhu/web-search)**  
-Web answers that cite the page, its retrieval time and its version date where the publisher gives one.
+Web search for AI models that reads each page at origin and cites it with its retrieval time and version date.
 
 ---
 
 ## METHODS FOR SOFTWARE WORK
 
 **[AI Governance](https://github.com/pauhu/ai-governance)**  
-Keep a register of AI systems, with impact assessments, change control and monitoring evidence.
+AI risk management: an AI system register, impact assessments, change control and monitoring evidence.
 
 **[Context Engineering](https://github.com/pauhu/context-engineering)**  
-Measure how source material changes model answers.
+Make a small model answer like a large one by feeding it the right sourced context, with retrieval and context tests to prove it.
 
 **[Forecasting](https://github.com/pauhu/forecasting)**  
-Write forecasts with resolution criteria and score them against outcomes and baselines.
+Forecasts you can check: resolution criteria, then scores against outcomes and baselines.
 
 **[Regulated Software](https://github.com/pauhu/regulated-software)**  
-Develop software for regulated industries with an AI coding assistant, keeping evidence an auditor can trace.
+Ship AI-written code in medical, automotive, finance and the public sector, and pass the audit.
 
 **[Shared Task Board](https://github.com/pauhu/shared-task-board)**  
-Several AI workers on one task board, with claims, leases, cross-review and receipts.
+Several AI workers on one task board, with atomic claims, leases, cross-review and receipts.
 
 **[Spec-Driven Development](https://github.com/pauhu/spec-driven-development)**  
-Numbered specs, checkable criteria, and tests that name them.
+Write the spec first and let AI coding tools build to it, traced from spec to test to merged code.
 
 ---
 
 ## METHODS FOR MODELS AND MACHINES
 
 **[CAN Bus Logging](https://github.com/pauhu/can-bus)**  
-Vehicle and machine logs, OBD-II included, read on your device. No control commands or writes without separate authorisation and interface safeguards.
+CAN bus and OBD-II logging and diagnostics for cars, trucks and machines, analysed on your own device, with writes only from a validated allowlist.
 
 **[Fine-Tuning](https://github.com/pauhu/fine-tuning)**  
-Adapt a small model to your own data and test the result on held-out data.
+Fine-tune a small language model on your own data and prove the gain on held-out tests before you ship it.
 
 **[Knowledge Graph](https://github.com/pauhu/knowledge-graph)**  
-A read-only graph over your databases, every fact traced to its row.
+Turn SQL databases into a read-only knowledge graph for AI models, every link traced to its exact row.
 
 **[Medical Devices](https://github.com/pauhu/medical-devices)**  
-Read-only analysis of device logs kept local, with privacy and safety review. Not for diagnosis or alarm handling.
+AI analysis of medical device logs on your own hardware, read-only, with privacy and safety review. For engineering, not diagnosis.
 
 **[Physical AI](https://github.com/pauhu/physical-ai)**  
-Risk assessment and pre-action safety checks for civilian robots. Checks alone do not make a robot safe.
+Risk assessment and pre-action safety checks for civilian robots and embodied AI, logged before each action.
 
 **[Quantization](https://github.com/pauhu/quantization)**  
-Shrink a model and measure what it loses on a held-out set.
+Shrink a model to run on edge devices and measure exactly what accuracy it loses on a held-out set.
 
 ---
 
 ## INTEROPERABILITY
 
 **[API Design](https://github.com/pauhu/api-design)**  
-OpenAPI contracts, versioning, and breaking-change checks before release.
+OpenAPI contracts, versioning and deprecation, with breaking-change checks before each release.
 
 **[Conformance Testing](https://github.com/pauhu/conformance-testing)**  
-Tie every test to a specification clause and check exchanges across parties.
+Conformance test suites tied to spec clauses, for standards compliance and interoperability plugtests.
 
 **[Connector Entries](https://github.com/pauhu/pauhu-eu-connector)**  
-The dataset entries and usage policies Pauhu Ltd publishes in the European Language Data Space.
+Pauhu Ltd dataset entries and ODRL usage policies for the European Language Data Space, in LanguageDCAT-AP 0.9.5.
 
 **[Data Mapping](https://github.com/pauhu/data-mapping)**  
-Map schemas and English, Finnish and Swedish terms, with reviewed crosswalks and round-trip tests.
+Schema mapping and multilingual crosswalks, with ambiguities reviewed and round-trip tests that catch lost meaning.
 
 **[Data Sharing](https://github.com/pauhu/data-sharing)**  
-Record the legal basis, agreement and machine-readable usage policy for each data flow.
+Data sharing agreements, licences and ODRL usage policies between organisations, machine-readable from contract to policy.
 
 **[Metadata](https://github.com/pauhu/metadata)**  
-Describe datasets in DCAT with controlled vocabularies, SHACL validation and origin version.
+DCAT-AP dataset records, controlled vocabularies and SHACL validation for data catalogues.
 
 ---
 
