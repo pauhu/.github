@@ -1,127 +1,110 @@
 # Pauhu
 
-Pauhu provides sourced AI answers with citations on prepaid usage at [pauhu.ai](https://pauhu.ai), and licensed EU language data with DCAT records and usage policies at [pauhu.eu](https://pauhu.eu). Our open methods are free to read.
+Pauhu answers questions from the source and cites it. Answers are available on prepaid usage at [pauhu.ai](https://pauhu.ai). Licensed EU language data, with DCAT records and usage policies, is sold at [pauhu.eu](https://pauhu.eu). Documentation: [pauhu.dev](https://pauhu.dev).
 
-The tools below plug into what you already use; the methods are open write-ups of practice.
-
-## The Pauhu Menu
-
-Every Pauhu repository, in one place. Each one has the same quickstart and works with the same developer key.
+Reading any repository is free. Answers from the Pauhu backend need a free developer key.
 
 ---
 
 ## TOOLS
 
-*Parts you plug into your own tools*
-
-What we sell: sourced answers with citations, on prepaid usage at [pauhu.ai](https://pauhu.ai).
+*Clients that call the Pauhu backend.*
 
 **[Bench](https://github.com/pauhu/llm-benchmark)**  
-Client for Pauhu small-model benchmarks served by the Pauhu demo backend.
+Client for small language model benchmarks in English, Finnish and Swedish, scored by the Pauhu backend.
 
 **[Client](https://github.com/pauhu/ai-assistant)**  
-Ask Pauhu sourced questions from your terminal.
+Ask Pauhu from your terminal and get a cited answer with a receipt.
 
 **[Database Client](https://github.com/pauhu/database-client)**  
-Client for reading records from a granted local database without modifying it; plans and receipts come from the Pauhu demo backend.
+Read-only questions over the tables of a local SQL database that you grant.
 
 **[Device Firewall](https://github.com/pauhu/llm-security)**  
-Firewall and network setup for devices that call the Pauhu AI API.
+Control which AI calls may leave a device that uses Pauhu.
 
 **[Edge AI](https://github.com/pauhu/edge-ai)**  
-Pauhu senses (reading, hearing, speaking, seeing) on your own device, where your device and model pack support them; the model pack is served by the Pauhu demo backend.
+Reading, hearing, speaking and seeing on your own device, where your device and the model pack support it.
 
 **[Folder Assistant](https://github.com/pauhu/local-ai)**  
-Client for running a Pauhu plan over a folder you granted; the plan comes from the Pauhu demo backend.
+Run Pauhu over the folders you grant, and nothing else.
 
 **[Linux Client](https://github.com/pauhu/pauhu-linux)**  
 Pauhu command line for Linux.
 
 **[MCP Server](https://github.com/pauhu/mcp-server)**  
-Connect your AI assistant to Pauhu over MCP.
+Connect any MCP-capable assistant to Pauhu sources for code, standards, law, terminology and translation.
 
 **[Measurement Provenance](https://github.com/pauhu/data-provenance)**  
-Client for reading a local measurement record with its origin; checks come from the Pauhu demo backend.
+Keep source, version date and validation results with each measurement record.
 
 **[Post-Quantum Cryptography](https://github.com/pauhu/post-quantum-cryptography)**  
-Proposed: post-quantum key encapsulation and signatures through an open library.
+Proposed: post-quantum key encapsulation and signatures, built on an open library.
 
 **[Tool Calling](https://github.com/pauhu/tool-calling)**  
-Tool calling for AI models: your model calls tools that run on your device, following tool plans from the Pauhu demo backend.
+Let a local model call tools that run on your device.
 
 **[Web Search](https://github.com/pauhu/web-search)**  
-Web answers that cite the page they came from, with its version date where the publisher gives one and the retrieval time.
+Web answers that cite the page, its retrieval time and its version date where the publisher gives one.
 
 ---
 
-## METHODS
-
-*Open methods for building with AI agents*
-
-The methods are free. What we sell: sourced answers with citations, on prepaid usage at [pauhu.ai](https://pauhu.ai).
+## METHODS FOR SOFTWARE WORK
 
 **[AI Governance](https://github.com/pauhu/ai-governance)**  
-Register, assess, change and monitor AI systems with evidence.
-
-**[Coding Agent](https://github.com/pauhu/coding-agent)**  
-Develop software for regulated environments with a coding agent, with traceable evidence.
+Keep a register of AI systems, with impact assessments, change control and monitoring evidence.
 
 **[Context Engineering](https://github.com/pauhu/context-engineering)**  
-Give AI models the right sourced context, and measure it.
+Measure how source material changes model answers.
 
 **[Forecasting](https://github.com/pauhu/forecasting)**  
-Write checkable forecasts, score them against outcomes and baselines.
+Write forecasts with resolution criteria and score them against outcomes and baselines.
 
-**[Multi-Agent Work](https://github.com/pauhu/multi-agent)**  
-Run several AI agents on shared work with coordinated claims, reviews and receipts.
+**[Regulated Software](https://github.com/pauhu/coding-agent)**  
+Develop software for regulated industries with an AI coding assistant, keeping evidence an auditor can trace.
+
+**[Shared Task Board](https://github.com/pauhu/multi-agent)**  
+Several AI workers on one task board, with claims, leases, cross-review and receipts.
 
 **[Spec-Driven Development](https://github.com/pauhu/spec-driven-development)**  
-Numbered specs, checkable criteria, tests that name them.
-
+Numbered specs, checkable criteria, and tests that name them.
 
 ---
 
 ## METHODS FOR MODELS AND MACHINES
 
-*Open methods for models, data and devices*
-
-The methods are free. What we sell: sourced answers with citations, on prepaid usage at [pauhu.ai](https://pauhu.ai).
-
 **[CAN Bus Logging](https://github.com/pauhu/can-bus)**  
-Vehicle and machine data logs on your device, OBD2 included; the method excludes control commands and writes unless separately authorised, and needs interface safeguards.
+Vehicle and machine logs, OBD-II included, read on your device. No control commands or writes without separate authorisation and interface safeguards.
 
 **[Fine-Tuning](https://github.com/pauhu/fine-tuning)**  
-Adapt a small model to your own sourced data, with held-out tests.
+Adapt a small model to your own data and test the result on held-out data.
 
 **[Knowledge Graph](https://github.com/pauhu/knowledge-graph)**  
 A read-only graph over your databases, every fact traced to its row.
 
 **[Medical Devices](https://github.com/pauhu/medical-devices)**  
-Read-only analysis of device logs kept local, with privacy and safety review checks; no diagnosis or alarm handling.
+Read-only analysis of device logs kept local, with privacy and safety review. Not for diagnosis or alarm handling.
 
 **[Physical AI](https://github.com/pauhu/physical-ai)**  
-Civilian robot risk assessment and pre-action safety checks; checks alone do not make a robot safe.
+Risk assessment and pre-action safety checks for civilian robots. Checks alone do not make a robot safe.
 
 **[Quantization](https://github.com/pauhu/quantization)**  
 Shrink a model and measure what it loses on a held-out set.
-
 
 ---
 
 ## INTEROPERABILITY
 
-*Open methods for exchanging data between organisations and systems*
-
-The methods are free. What we sell: licensed EU language data with DCAT records and usage policies, at [pauhu.eu](https://pauhu.eu).
-
 **[API Design](https://github.com/pauhu/api-design)**  
-Write OpenAPI contracts, version them and catch breaking changes before release.
+OpenAPI contracts, versioning, and breaking-change checks before release.
 
 **[Conformance Testing](https://github.com/pauhu/conformance-testing)**  
-Tie every test to a specification clause and verify exchanges across parties.
+Tie every test to a specification clause and check exchanges across parties.
+
+**[Connector Entries](https://github.com/pauhu/pauhu-eu-connector)**  
+The dataset entries and usage policies Pauhu Ltd publishes in the European Language Data Space.
 
 **[Data Mapping](https://github.com/pauhu/data-mapping)**  
-Map schemas and en, fi and sv terms with reviewed crosswalks and round-trip tests.
+Map schemas and English, Finnish and Swedish terms, with reviewed crosswalks and round-trip tests.
 
 **[Data Sharing](https://github.com/pauhu/data-sharing)**  
 Record the legal basis, agreement and machine-readable usage policy for each data flow.
@@ -131,8 +114,8 @@ Describe datasets in DCAT with controlled vocabularies, SHACL validation and ori
 
 ---
 
-**Developer key:** free, sign in with GitHub at https://pauhu.dev. Valid 90 days, 50 requests a day (reset 00:00 UTC), at most 5 a minute. Reading any repository is free. METHOD.md texts are CC BY 4.0 and repository code is Apache 2.0, as each repository's LICENSE and NOTICE files state; answers from the Pauhu demo backend need the key.
+**Developer key:** free, sign in with GitHub at https://pauhu.dev. Valid 90 days, 50 requests a day (reset 00:00 UTC), at most 5 a minute. METHOD.md texts are CC BY 4.0 and code is Apache 2.0, as each repository's LICENSE and NOTICE state.
+
+Methods describe practice. They do not replace safety validation or regulatory assessment in your field.
 
 Copyright © 2026 Pauhu Ltd.
-
-*Methods describe practice; they are not a substitute for safety validation or regulatory assessment in your field.*
