@@ -32,9 +32,6 @@ Drive real terminal sessions and builds without a model turn per command.
 **[MCP Server](https://github.com/pauhu/mcp-server)**  
 Connects any AI assistant to named sources for code, standards, law, terminology, translation, cross-reference and a live terminal. Connecting is the whole install.
 
-**[Measurement Provenance](https://github.com/pauhu/data-provenance)**  
-Lineage and audit trail for sensor and measurement data, from the instrument to the AI model, with source, version date and validation results attached.
-
 **[Post-Quantum Cryptography](https://github.com/pauhu/post-quantum-cryptography)**  
 Quantum-safe key encapsulation and signatures for AI tools and devices, built on an open library.
 
@@ -83,7 +80,7 @@ Turn SQL databases into a read-only knowledge graph for AI models, every link tr
 AI analysis of medical device logs on your own hardware, read-only, with privacy and safety review. For engineering, not diagnosis.
 
 **[Physical AI](https://github.com/pauhu/physical-ai)**  
-Risk assessment and pre-action safety checks for civilian robots and embodied AI, logged before each action.
+Risk assessment and pre-action safety checks for civilian robots and embodied AI, logged before each action. Checks alone do not make a robot safe.
 
 **[Quantization](https://github.com/pauhu/quantization)**  
 Shrink a model to run on edge devices and measure exactly what accuracy it loses on a held-out set.
@@ -106,6 +103,9 @@ Schema mapping and multilingual crosswalks, with ambiguities reviewed and round-
 
 **[Data Sharing](https://github.com/pauhu/data-sharing)**  
 Data sharing agreements, licences and ODRL usage policies between organisations, machine-readable from contract to policy.
+
+**[Measurement Provenance](https://github.com/pauhu/data-provenance)**  
+Lineage and audit trail for sensor and measurement data, from the instrument to the AI model, with source, version date and validation results attached.
 
 **[Metadata](https://github.com/pauhu/metadata)**  
 DCAT-AP dataset records, controlled vocabularies and SHACL validation for data catalogues.
