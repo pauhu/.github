@@ -112,8 +112,6 @@ Describe datasets in DCAT with controlled vocabularies, SHACL validation and ori
 
 ---
 
-**Developer key:** free, sign in with GitHub at https://pauhu.dev. Valid 90 days, 50 requests a day (reset 00:00 UTC), at most 5 a minute. METHOD.md texts are CC BY 4.0 and code is Apache 2.0, as each repository's LICENSE and NOTICE state.
-
-Methods describe practice. They do not replace safety validation or regulatory assessment in your field.
+Our developer key is valid 90 days, with 50 requests a day (reset 00:00 UTC), at most 5 requests a minute. METHOD.md texts are CC BY 4.0 and code is Apache 2.0.
 
 Copyright © 2026 Pauhu Ltd.
