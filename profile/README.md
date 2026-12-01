@@ -21,7 +21,7 @@ Ask questions of your local SQL database read-only, through the tables you grant
 Decide which AI calls may leave the machine, and keep prompts and data local by default.
 
 **[Edge AI](https://github.com/pauhu/edge-ai)**  
-Ultralight modules that read, hear, speak and see on your own device, backed by the Pauhu knowledge engine.
+Ultralight modules that read, hear, speak and see on your own device where it and the model pack support it, backed by the Pauhu knowledge engine.
 
 **[Folder Assistant](https://github.com/pauhu/local-ai)**  
 Local AI over the folders you grant, and nothing else.
@@ -36,7 +36,7 @@ Connects any AI assistant to named sources for code, standards, law, terminology
 Lineage and audit trail for sensor and measurement data, from the instrument to the AI model, with source, version date and validation results attached.
 
 **[Post-Quantum Cryptography](https://github.com/pauhu/post-quantum-cryptography)**  
-Proposed: quantum-safe key encapsulation and signatures for AI tools and devices, built on an open library.
+Quantum-safe key encapsulation and signatures for AI tools and devices, built on an open library.
 
 **[Tool Calling](https://github.com/pauhu/tool-calling)**  
 Function calling for local and small language models: plans which tool to call, runs it on your device, works with MCP.
@@ -52,7 +52,7 @@ Web search for AI models that reads each page at origin and cites it with its re
 AI risk management: an AI system register, impact assessments, change control and monitoring evidence.
 
 **[Context Engineering](https://github.com/pauhu/context-engineering)**  
-Make a small model answer like a large one by feeding it the right sourced context, with retrieval and context tests to prove it.
+Measure how sourced context changes a model's answers, with retrieval and context tests.
 
 **[Forecasting](https://github.com/pauhu/forecasting)**  
 Forecasts you can check: resolution criteria, then scores against outcomes and baselines.
