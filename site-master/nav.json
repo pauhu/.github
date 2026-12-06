@@ -1,0 +1,225 @@
+{
+ "pauhu.ai": {
+  "links": [
+   {
+    "href": "/app/",
+    "label": "App"
+   },
+   {
+    "href": "/api/",
+    "label": "API"
+   },
+   {
+    "href": "/faq/",
+    "label": "FAQ"
+   },
+   {
+    "href": "/team/",
+    "label": "Team"
+   },
+   {
+    "href": "/contact/",
+    "label": "Contact"
+   }
+  ],
+  "icons": [
+   {
+    "kind": "github",
+    "href": "https://github.com/pauhu"
+   },
+   {
+    "kind": "discord",
+    "href": "https://discord.gg/tCBF5swNbV"
+   }
+  ],
+  "cta": {
+   "href": "/signin/",
+   "label": "Sign in",
+   "style": "link"
+  },
+  "pauhu_sites_menu": true
+ },
+ "pauhu.eu": {
+  "links": [
+   {
+    "href": "/datasets/",
+    "label": "Datasets"
+   },
+   {
+    "href": "/team/",
+    "label": "Team"
+   },
+   {
+    "href": "/contact/",
+    "label": "Contact"
+   }
+  ],
+  "icons": [
+   {
+    "kind": "cart",
+    "href": "/cart/"
+   },
+   {
+    "kind": "github",
+    "href": "https://github.com/pauhu"
+   },
+   {
+    "kind": "discord",
+    "href": "https://discord.gg/tCBF5swNbV"
+   }
+  ],
+  "cta": null,
+  "pauhu_sites_menu": true
+ },
+ "pauhu.com": {
+  "links": [
+   {
+    "href": "/translation/",
+    "label": "Translation"
+   },
+   {
+    "href": "/plugins/",
+    "label": "Plugins"
+   },
+   {
+    "href": "/certified/",
+    "label": "Certified translation"
+   },
+   {
+    "href": "/terms/",
+    "label": "Terms"
+   },
+   {
+    "href": "/contact/",
+    "label": "Contact"
+   }
+  ],
+  "icons": [],
+  "cta": {
+   "href": "/forms-v2/",
+   "label": "Order Now",
+   "style": "btn"
+  },
+  "pauhu_sites_menu": true
+ },
+ "pauhu.fi": {
+  "links": [
+   {
+    "href": "/translation/",
+    "label": "Translation"
+   },
+   {
+    "href": "/plugins/",
+    "label": "Plugins"
+   },
+   {
+    "href": "/certified/",
+    "label": "Certified translation"
+   },
+   {
+    "href": "/terms/",
+    "label": "Terms"
+   },
+   {
+    "href": "/contact/",
+    "label": "Contact"
+   }
+  ],
+  "icons": [],
+  "cta": {
+   "href": "/forms-v2/",
+   "label": "Order Now",
+   "style": "btn"
+  },
+  "pauhu_sites_menu": true
+ },
+ "pauhu.dev": {
+  "links": [
+   {
+    "href": "/skills/",
+    "label": "Skills"
+   },
+   {
+    "href": "/changelog/",
+    "label": "Changelog"
+   },
+   {
+    "href": "/contact/",
+    "label": "Support"
+   }
+  ],
+  "icons": [
+   {
+    "kind": "github",
+    "href": "https://github.com/pauhu"
+   },
+   {
+    "kind": "discord",
+    "href": "https://discord.gg/tCBF5swNbV"
+   }
+  ],
+  "cta": null,
+  "pauhu_sites_menu": true
+ },
+ "mimebench.com": {
+  "links": [
+   {
+    "href": "/method.html",
+    "label": "Method"
+   },
+   {
+    "href": "/contact.html",
+    "label": "Contact"
+   },
+   {
+    "href": "https://mimebench.dev/",
+    "label": "Public results"
+   }
+  ],
+  "icons": [],
+  "cta": {
+   "href": "/contact.html",
+   "label": "Get Started",
+   "style": "btn"
+  },
+  "pauhu_sites_menu": true
+ },
+ "mimebench.dev": {
+  "links": [
+   {
+    "href": "/",
+    "label": "Results"
+   },
+   {
+    "href": "/method.html",
+    "label": "Method"
+   },
+   {
+    "href": "/about.html",
+    "label": "About"
+   },
+   {
+    "href": "/contact.html",
+    "label": "Contact"
+   }
+  ],
+  "icons": [
+   {
+    "kind": "github",
+    "href": "https://github.com/pauhu"
+   }
+  ],
+  "cta": {
+   "href": "https://api.pauhu.ai/v1/dev/github/start",
+   "label": "Get Dev Key",
+   "style": "btn"
+  },
+  "pauhu_sites_menu": false
+ },
+ "footer_columns": [
+  "Explore",
+  "Company",
+  "Legal"
+ ],
+ "_note": "owner 2026-12-03: master minus the For programs column"
+}
