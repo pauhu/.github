@@ -2,9 +2,9 @@
 
 Data and APIs for people and AI systems.
 
-**[pauhu.ai](https://pauhu.ai)** · Answers that name their sources. [Docs](https://pauhu.ai/docs)
+**[pauhu.ai](https://pauhu.ai)** · Tools to make your own AI. [Docs](https://pauhu.ai/docs)
 
-**[pauhu.eu](https://pauhu.eu)** · European datasets with recorded sources. [Docs](https://pauhu.eu/docs/)
+**[pauhu.eu](https://pauhu.eu)** · Interoperable European data and tools. [Docs](https://pauhu.eu/docs/)
 
 ## Developer key
 
