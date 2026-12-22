@@ -1,0 +1,241 @@
+/* luxury.css: theme layer, loaded after style.css and store.css. Tokens + finish only; no layout or markup change. */
+:root{
+ --paper:#fbfaf7;--ink:#0b1a2e;--mute:#5d6470;--hair:#e4e1d8;
+ --acc:#002855;--acc2:#a8865a;--band:#002855;--band-ink:#f4f1ea;
+ --ok:#0b5d33;--hold:#8a4300;--bad:#a3111b;
+ --r:2px;--ease:cubic-bezier(.2,.7,.1,1);--t:.28s;
+ --shadow:0 1px 0 rgba(11,26,46,.04),0 12px 32px -18px rgba(0,40,85,.28);
+}
+html{-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{background:var(--paper);color:var(--ink);font-feature-settings:"kern","liga","tnum" 0}
+::selection{background:var(--band);color:var(--band-ink)}
+a{text-underline-offset:.22em;text-decoration-thickness:1px;transition:color var(--t) var(--ease)}
+a:focus-visible,button:focus-visible,input:focus-visible+label{outline:2px solid var(--acc2);outline-offset:3px;border-radius:var(--r)}
+
+/* masthead: quiet, sticky, translucent */
+.mast{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.86);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--hair)}
+.mast .g{padding:18px 0 14px}
+.mast nav a{color:var(--ink);letter-spacing:.14em;position:relative}
+.mast nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:1px;background:var(--acc2);transition:right var(--t) var(--ease)}
+.mast nav a:hover{color:var(--acc)}.mast nav a:hover::after,.mast nav a[aria-current]::after{right:0}
+.ruler{display:none}
+
+/* hero: deep navy band, light type */
+.passport{background:var(--band);color:var(--band-ink);padding:clamp(56px,9vw,128px) 0 clamp(56px,8vw,112px)}
+.passport h1{color:#fff;font-weight:600;letter-spacing:-.04em}
+.passport .def,.passport .k,.passport .pp{color:rgba(244,241,234,.78)}
+.passport a{color:#fff}
+.passport .btn{background:var(--band-ink);color:var(--band);border-color:var(--band-ink)}
+.passport .btn:hover{background:#fff;color:var(--band)}
+.passport .btn.q{background:transparent;color:var(--band-ink);border-color:rgba(244,241,234,.5)}
+.passport .btn.q:hover{border-color:var(--acc2);color:#fff}
+.passport .reg>dt{color:var(--acc2)}
+
+/* buttons: thin, precise, calm motion */
+.btn,.cta a{display:inline-block;padding:14px 26px;border:1px solid var(--band);border-radius:var(--r);background:var(--band);color:var(--band-ink);text-decoration:none;letter-spacing:.16em;transition:background var(--t) var(--ease),color var(--t) var(--ease),border-color var(--t) var(--ease),transform var(--t) var(--ease),box-shadow var(--t) var(--ease)}
+.btn:hover,.cta a:hover{transform:translateY(-1px);box-shadow:var(--shadow);color:var(--band-ink)}
+.btn.q{background:transparent;color:var(--band)}
+.btn.q:hover{background:var(--band);color:var(--band-ink)}
+
+/* sections: air and hairlines */
+.body section{padding-top:clamp(40px,6vw,88px)}
+section h2{letter-spacing:-.02em}
+.lab,.n,caption,th,.reg>dt{color:var(--mute);letter-spacing:.16em}
+.h{color:var(--acc)}
+
+/* cards, doors, routes, store: surfaces lift, never shout */
+.card,.box,.door,.picker,.routes li,.rail .blk{background:#fff;border:1px solid var(--hair)!important;border-radius:var(--r);transition:border-color var(--t) var(--ease),box-shadow var(--t) var(--ease),transform var(--t) var(--ease)}
+.card:hover,.door:hover,.routes li:hover{border-color:var(--acc2)!important;box-shadow:var(--shadow);transform:translateY(-2px)}
+.seg-l{border-radius:var(--r);transition:background var(--t) var(--ease),color var(--t) var(--ease)}
+.seg-i:checked+.seg-l{background:var(--band);color:var(--band-ink);border-color:var(--band)}
+.seg-l small{color:var(--acc2)}
+input,select,textarea{border-radius:var(--r)}
+input[type=range]{accent-color:var(--band)}
+table{border-collapse:collapse}
+th,td{border-bottom:1px solid var(--hair)!important}
+td.num,.price,.mono{font-variant-numeric:tabular-nums}
+
+/* footer: navy close */
+footer{background:var(--band);color:rgba(244,241,234,.74);border-top:0!important;margin-top:clamp(56px,8vw,120px);padding:56px 0 64px;box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+footer a{color:var(--band-ink)}footer a:hover{color:var(--acc2)}
+footer h2{color:var(--acc2)!important}
+
+/* phone first: comfortable taps, no hover lift on touch */
+@media (max-width:720px){
+ .mast .g{padding:12px 0 10px}
+ .mast nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+ .mast nav{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;max-width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 88%,transparent)}
+ .mast nav::-webkit-scrollbar{display:none}
+ .mast nav a{flex:0 0 auto;white-space:nowrap}
+ .btn,.cta a{padding:15px 22px;min-height:48px;width:100%;text-align:center;margin:0 0 10px}
+ .passport{padding:48px 0 56px}
+}
+@media (hover:none){.card:hover,.door:hover,.routes li:hover,.btn:hover,.cta a:hover{transform:none;box-shadow:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.btn:hover,.cta a:hover,.card:hover,.door:hover,.routes li:hover{transform:none}}
+@media print{.mast{position:static;backdrop-filter:none}.passport,footer{background:none;color:#000;box-shadow:none}}
+
+/* media: fluid, accessible images and video (markup contract in MEDIA-SPEC.md) */
+img,svg,video,picture{max-width:100%;height:auto}
+img{font-style:italic;color:var(--mute)}
+.media{position:relative;margin:0;overflow:hidden;border-radius:var(--r);background:var(--band);aspect-ratio:16/9}
+.media.sq{aspect-ratio:1}.media.tall{aspect-ratio:4/5}
+.media>img,.media>video,.media>picture>img{display:block;width:100%;height:100%;object-fit:cover}
+.media figcaption{position:absolute;left:0;right:0;bottom:0;padding:12px 16px;background:linear-gradient(transparent,rgba(0,24,51,.82));color:var(--band-ink);font-size:14px;line-height:20px}
+.media .play{position:absolute;right:12px;top:12px;min-width:44px;min-height:44px;border:1px solid rgba(244,241,234,.6);border-radius:999px;background:rgba(0,40,85,.55);color:#fff;font:400 11px/20px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:12px 16px;cursor:pointer}
+.media .play:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.media .still{display:none}
+.logos img{filter:grayscale(1);opacity:.78;transition:filter var(--t) var(--ease),opacity var(--t) var(--ease)}
+.logos img:hover,.logos a:focus-visible img{filter:none;opacity:1}
+footer .logos img,footer .logos img:hover,footer .logos a:focus-visible img{filter:brightness(0) invert(1);opacity:.88}
+@media (prefers-reduced-motion:reduce){.media video[autoplay]{display:none}.media .still{display:block}}
+@media (prefers-contrast:more){.media figcaption{background:rgba(0,24,51,.96)}.logos img{filter:none;opacity:1}}
+
+/* cinematic hero: full-bleed photo/loop under a navy veil, type set like a hotel letterhead */
+.passport.cine{position:relative;isolation:isolate;min-height:min(92svh,980px);display:flex;align-items:flex-end;padding:0;background:var(--band);overflow:hidden}
+.passport.cine>.bg{position:absolute;inset:0;z-index:-2;margin:0}
+.passport.cine>.bg>video,.passport.cine>.bg img{width:100%;height:100%;object-fit:cover;display:block}
+.passport.cine>.bg .still{display:none}
+.passport.cine::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,24,51,.28) 0%,rgba(0,24,51,.62) 34%,rgba(0,24,51,.87) 56%,rgba(0,20,43,.95) 100%)}
+.passport.cine>.g{width:100%;padding:clamp(120px,22vh,240px) 0 clamp(48px,9vh,104px)}
+.passport.cine h1{font-weight:300;letter-spacing:-.035em;line-height:1.02;color:#fff;text-wrap:balance;text-shadow:0 1px 24px rgba(0,20,43,.35)}
+.passport.cine h1::before{content:"";display:block;width:56px;height:1px;background:var(--acc2);margin:0 0 28px}
+.passport.cine .def{color:rgba(255,255,255,.86);max-width:44ch}
+.passport.cine .credit{position:absolute;right:16px;bottom:12px;font:400 10px/16px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.passport.cine .play{position:absolute;right:16px;top:calc(var(--mastH,64px) + 16px);z-index:2;min-width:44px;min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.45);border-radius:999px;background:rgba(0,24,51,.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:400 10px/44px var(--mono);letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.passport.cine .play:hover{border-color:var(--acc2)}
+.passport.cine .btn{background:#fff;color:var(--band);border-color:#fff}
+.passport.cine .btn.q{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.passport.cine .btn.q:hover{border-color:var(--acc2);background:rgba(255,255,255,.06)}
+/* overlay masthead on cinematic pages */
+body:has(.passport.cine) .mast{background:rgba(0,20,43,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(168,134,90,.35);position:fixed;left:0;right:0;transition:background var(--t) var(--ease)}
+body:has(.passport.cine) .mast .brand img{filter:brightness(0) invert(1)}
+body:has(.passport.cine) .mast nav a{color:#fff}
+body.scrolled:has(.passport.cine) .mast{background:rgba(251,250,247,.9);border-bottom:1px solid var(--hair)}
+body.scrolled:has(.passport.cine) .mast .brand img{filter:none}
+body.scrolled:has(.passport.cine) .mast nav a{color:var(--ink)}
+/* section openers: eyebrow + gold hairline */
+.body section>h2:first-child,.shop>h2{position:relative;padding-top:20px}
+.body section>h2:first-child::before,.shop>h2::before{content:"";position:absolute;top:0;left:0;width:40px;height:1px;background:var(--acc2)}
+@media (max-width:720px){.passport.cine{min-height:86svh}.passport.cine::before{background:linear-gradient(180deg,rgba(0,24,51,.40) 0%,rgba(0,24,51,.87) 22%,rgba(0,20,43,.95) 100%)}.passport.cine h1{font-size:clamp(38px,11vw,56px)}}
+@media (prefers-reduced-motion:reduce){.passport.cine>.bg>video{display:none}.passport.cine>.bg .still{display:block}.passport.cine .play{display:none}}
+/* full-bleed cinematic hero; content stays on the page grid */
+html{overflow-x:clip}
+.passport.cine{margin-inline:calc(50% - 50vw);padding-inline:max(var(--pad,16px),calc(50vw - 50%))}
+.passport.cine .credit{right:max(var(--pad,16px),calc(50vw - 50% + 16px))}
+body:has(.passport.cine) .mast{padding-inline:max(var(--pad,16px),calc((100vw - var(--max,1440px))/2 + var(--pad,16px)))}
+.passport.cine .play{right:max(var(--pad,16px),16px)}
+/* owner 10-20: footer logos smaller, one shared scale (logos_scale.py) */
+footer .logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:24px 40px}
+footer .logos img{max-width:100%;height:auto}
+
+/* owner 10-20: inner margin in bordered boxes (copyfix.py) */
+.card,.box,.door,.picker,.rail .blk{padding:clamp(16px,4vw,28px)}
+
+/* owner 10-20: nav icons (navicons.py) */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.mast nav a.ic{display:inline-flex;align-items:center;gap:6px;min-width:44px;min-height:44px;justify-content:center;letter-spacing:0}.mast nav a.ic::after{display:none}.mast nav a.ic .mc-i+.mc-i{display:none}.mast nav .mc-i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}.mast nav .mc-i circle{fill:currentColor;stroke:none}.mast nav .gh-i{width:20px;height:20px;fill:currentColor}.mast nav .gh-n{font:500 13px/1 var(--mono,monospace)}.mast nav .gh-n::before{content:"\2605\00a0"}@media (max-width:760px){header.mast>.g{display:flex;flex-wrap:wrap;align-items:center;column-gap:2px}header.mast>.g>.brand{order:0;margin-right:auto}header.mast nav.pri{display:contents}header.mast nav.pri a.ic{order:1}header.mast>.g::after{content:"";flex-basis:100%;order:2}header.mast nav.pri a:not(.ic){order:3}}.mast nav a{min-width:44px;justify-content:center}
+
+/* R9: subpages inherit the home hero (owner 10-20) */
+body.reg{display:block}
+.passport.cine.sub{min-height:auto}
+.passport.cine.sub>.g{padding:clamp(128px,20vh,220px) 0 clamp(40px,7vh,80px)}
+.passport.cine.sub .k,.passport.cine.sub .pp,.passport.cine.sub .pp *{color:rgba(255,255,255,.86)}
+@media (max-width:720px){.passport.cine.sub{min-height:auto}.passport.cine.sub>.g{padding:184px 0 40px}.sbox input::placeholder{font-size:14px}}
+
+/* R13 accessibility candidate */
+footer h2{color:#e0c69f!important}
+footer .legal,footer .legal a,footer .note{color:#f4f1ea!important}
+.seg-l small{color:#5e4522!important}
+.seg-i:checked+.seg-l small{color:inherit!important;opacity:1}
+.mc .btn,.mc-a .btn,.mc-panel .btn{background:#002855!important;color:#fff!important;border-color:#002855!important}
+.mc .btn.q,.mc-a .btn.q,.mc-panel .btn.q{background:#fff!important;color:#002855!important;border-color:#002855!important}
+button:disabled,.btn[aria-disabled=true]{opacity:1!important;background:#e6e6e6!important;color:#434343!important;border-color:#555!important}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #005fcc!important;outline-offset:3px;box-shadow:0 0 0 6px #fff!important}
+input,select,textarea{font-size:16px!important}
+.r13-mobile{display:none}.r13-desktop{display:contents}
+.r13-days{font-size:16px;color:#343b46;line-height:1.5}
+@media(max-width:760px){
+ .mast .g{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:6px;padding-top:6px!important;padding-bottom:6px!important}
+ .mast .g::after{display:none!important}.mast .ruler{display:none!important}
+ .mast nav.pri{display:flex!important;flex:none;align-items:center;gap:4px!important;overflow:visible!important}.r13-desktop{display:none!important}.mast .brand{flex:1;min-width:0}.mast .brand img{max-width:128px;height:auto}
+ .r13-mobile{display:flex;align-items:center;gap:4px}.mast nav.pri>a{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+ .r13-mobile svg{width:22px;height:22px}.r13-mobile .mc-i{fill:none;stroke:currentColor;stroke-width:1.6}
+ .r13-mobile summary{display:flex;align-items:center;justify-content:center;min-width:48px;min-height:44px;cursor:pointer}
+ .r13-mobile[open] .r13-menu{position:absolute;left:0;right:0;top:100%;padding:12px;display:flex!important;flex-direction:column;gap:4px;background:#fff;box-shadow:0 5px 12px #0003;max-height:65dvh;overflow:auto;mask-image:none!important}
+.mast nav:has(.r13-mobile[open]){-webkit-mask-image:none!important;mask-image:none!important}
+ .r13-mobile .r13-menu a{color:#002855!important;min-height:44px;min-width:44px;display:flex;align-items:center;padding:6px 12px!important}
+ .passport.home{padding-top:24px!important;padding-bottom:28px!important}
+ .passport.home h1{font-size:clamp(32px,9vw,44px)!important;line-height:1.12!important;margin-bottom:16px!important}
+ .passport.home .fold-copy .def{font-size:18px!important;line-height:1.45!important}
+ .passport.home .cta{margin-top:12px!important;gap:8px!important}
+ .passport.home .cta a{padding:12px!important;letter-spacing:.04em!important}
+ .mc-l li{flex-wrap:wrap}.mc-p,.mc-x{white-space:nowrap}
+}
+
+button,.btn,summary{min-height:44px;min-width:44px}
+.mast nav a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+
+/* R13 verified hit areas and menu contrast */
+.mast .brand{min-height:44px;display:flex;align-items:center}.r13-mobile summary{color:#002855!important}body:has(.passport.cine) .r13-mobile summary{color:#fff!important}body.scrolled:has(.passport.cine) .r13-mobile summary{color:#002855!important}
+
+/* R13 touch targets */
+a[href]{min-height:44px;min-width:44px;display:inline-flex;align-items:center;max-width:100%;overflow-wrap:anywhere}
+
+/* Avoid low-contrast intermediate button colours; keep motion only. */
+.btn,.cta a{transition-property:transform,box-shadow!important}
+input[type=range]{min-height:44px}
+.seg-l{display:flex;align-items:center;justify-content:center;min-height:44px}
+
+/* Readable supporting text on the light content surface. */
+.sg .note{color:#505862!important;opacity:1!important}
+
+/* R15 (owner 10-21: "what's up with the nav? eg uglyness", "there is a white bar under the fold") */
+.mast nav.pri a,.mast nav.pri summary{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+@media (min-width:761px){.mast nav.pri{display:flex;align-items:center;gap:clamp(4px,1.2vw,16px)}.mast nav.pri a{padding:0 8px}}
+.mast nav.pri>a.ic{order:1}.mast nav.pri>.r13-desktop,.mast nav.pri>.r13-mobile{order:2}
+.passport.home.cine{min-height:100svh}
+@media (max-width:720px){.passport.home.cine{min-height:100svh}}
+.sg:not(:has(>.h)){display:block}.sg:not(:has(>.h))>.c{max-width:72ch}
+.wrap>a.lab[href="#main"]:not(:focus){position:absolute;width:1px;height:1px;min-height:0;min-width:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap>a.lab[href="#main"]:focus{position:fixed;left:12px;top:12px;z-index:100;background:#fff;color:#002855;padding:10px 16px}
+.passport.home .def+.def{grid-row:4;margin-top:8px}.passport.home .def+.def~.cta{grid-row:5}
+.mast nav.pri .r13-desktop>a{order:2}
+.pr.soon span{font:500 16px/1.5 inherit;letter-spacing:0;color:#343b46}
+/* R15 (owner 10-21: "12 months, plus VAT should move down to the next row") */
+.pr>small{display:block;flex-basis:100%;margin-top:2px}
+
+/* owner hold: not open for online purchase yet */
+.soon{filter:grayscale(1)}
+.soon .soon-blur{filter:none}
+.soon button,.soon .btn,a.soon-off{pointer-events:none;opacity:.5;filter:grayscale(1);cursor:not-allowed}
+.soon-badge{display:inline-block;margin:0 0 .5em;padding:.2em .6em;border:1px solid currentColor;border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.02em;filter:none}
+
+@media (max-width:720px){
+.passport.cine{min-height:auto;align-items:flex-start}
+.passport.cine>.g{padding:calc(var(--mastH,64px) + 48px) 0 40px}
+.passport.cine h1::before{margin-bottom:16px}
+}
+@media (max-width:720px){
+.passport.cine.sub>.g{padding:calc(var(--mastH,64px) + 16px) 0 24px}
+.passport.cine.sub .fold-copy{display:flex;flex-direction:column}
+.passport.cine.sub .fold-copy>.rail{order:1}
+.passport.cine.sub .fold-copy>.fold-row-sample,.passport.cine.sub .fold-copy>.fold-points{order:2}
+}
+
+/* Sub-heroes that carry the doors (pauhu.com About, Team): the action row spans the grid like the home hero. */
+.passport.cine.sub>.g>.cta{grid-column:1/-1;display:flex;flex-wrap:wrap}
+
+/* SITES-FOOTER-R1 1103 */
+@media (min-width:1001px){.passport .cta-after,.passport.reg .def~.cta{grid-row:4}}@media (min-width:600px){.passport .cta-after{justify-self:start}}footer .fgrid{display:grid;gap:24px 32px;grid-template-columns:1fr;margin:24px 0}@media (min-width:900px){footer .fgrid{grid-template-columns:minmax(200px,260px) minmax(0,1fr);column-gap:96px}}footer .fpart .logos{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:20px;list-style:none;margin:0;padding:0}footer .fcols{display:grid;gap:8px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin:0}footer .fcols h3{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 4px}footer .fcols ul{list-style:none;margin:0;padding:0}footer .fcols ul li{padding-left:0}footer .fcols a{display:inline-block;min-height:44px;min-width:44px;padding:10px 0;box-sizing:border-box}footer .legal.co{display:block;text-align:left;margin:0;padding:12px 0 24px;line-height:1.8}footer .legal.co>span{white-space:nowrap}footer .legal.co .sep{margin:0 10px}footer .legal.co a{display:inline-block;min-height:44px;min-width:44px;padding:10px 0;box-sizing:border-box}@media (max-width:599px){footer .legal.co>span{display:block;white-space:normal}footer .legal.co .sep{display:none}}
+
+/* Motion: a short press on buttons, nothing when the visitor asks for less movement. */
+@media (prefers-reduced-motion:no-preference){.btn:active,.cta a:active,button:active:not(:disabled){transform:scale(.97);transition:transform 100ms cubic-bezier(.16,1,.3,1)}}
+
+/* Shared site scale and button alignment. */
+a.btn{justify-content:center;font-family:var(--mono)}
+@media (min-width:721px){.passport.home h1{font-size:clamp(38px,7vw,88px)!important}}
+.body section{padding-top:40px;padding-bottom:64px}
+
+/* EU-HERO-OVERFLOW-1203: the full-bleed hero is sized from 100vw, which includes a classic scrollbar; clip the sideways spill without making a scroll container */
+html:has(.passport.cine),body:has(.passport.cine){overflow-x:clip}
+
+.wrap>a.lab[href="#main"]:focus{display:inline-flex;align-items:center;box-sizing:border-box;min-height:44px;min-width:44px}
