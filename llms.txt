@@ -1,8 +1,8 @@
 # Pauhu
 
-> Pauhu organisation defaults: security policy. Reading is free; backend access requires a free Pauhu developer key.
+> Pauhu organisation defaults: security policy. Search works without a key; the quickstart uses a free Pauhu developer key.
 
-- [Developer key](https://api.pauhu.dev/v1/dev/github/start): sign in with GitHub; free, 90 days, 50 requests a day, at most 5 a minute
+- [Developer key](https://api.pauhu.dev/v1/dev/github/start): sign in with GitHub; free, 90 days, 50 requests a day
 - [AGENTS.md](AGENTS.md): instructions for AI agents
 - [server.json](server.json): MCP remote server
 - [Skill](skills/pauhu-developer-key/SKILL.md)

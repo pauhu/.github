@@ -15,7 +15,4 @@ Data and APIs for people and AI systems.
 **[MCP Server](https://github.com/pauhu/pauhu-mcp)**  
 Connects an AI assistant to Pauhu.
 
-**[Connector Entries](https://github.com/pauhu/pauhu-connector)**  
-Datasets and terms of use for the European Language Data Space.
-
 Copyright © 2026 Pauhu Ltd.
